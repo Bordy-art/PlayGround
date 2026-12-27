@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#171221">
+  <meta name="description" content="Willowmere — an original 16-bit inspired farming and village life game. Restore an overgrown farm, befriend villagers and bring a sleepy valley back to life.">
+  <title>Willowmere — A Cozy Valley Life</title>
+  <link rel="preload" href="assets/Silkscreen-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/Silkscreen-Bold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app">
+    <div id="stage">
+      <canvas id="game" width="720" height="450" tabindex="0" aria-label="Willowmere — a cozy 16-bit farming and village life game"></canvas>
+      <button id="start-overlay" type="button" aria-label="Start Game">Start Game</button>
+    </div>
+    <div id="loading" role="status" aria-live="polite">
+      <span id="loading-text">Planting the valley...</span>
+      <span class="bar" aria-hidden="true"><i></i></span>
+    </div>
+  </main>
+  <noscript>
+    <p style="color:#ffe9ad;text-align:center;padding:24px;font-family:monospace">Willowmere needs JavaScript to run. Please enable it and reload.</p>
+  </noscript>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
